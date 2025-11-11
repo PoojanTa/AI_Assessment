@@ -1,0 +1,72 @@
+[
+  {
+    "id": "sample_1",
+    "Patient": "John Doe",
+    "Diagnosis": "Type II Diabetes",
+    "Treatment": "Metformin 500mg twice daily",
+    "Follow-up": "3 months"
+  },
+  {
+    "id": "sample_2",
+    "Patient": "Mary Smith",
+    "Diagnosis": "Hypertension",
+    "Treatment": "Lisinopril 10mg daily",
+    "Follow-up": "1 month"
+  },
+  {
+    "id": "sample_3",
+    "Patient": "Alice Brown",
+    "Diagnosis": "Acute Bronchitis",
+    "Treatment": "Azithromycin course",
+    "Follow-up": "PRN"
+  },
+  {
+    "id": "sample_4",
+    "Patient": "Robert Gray",
+    "Diagnosis": "COPD",
+    "Treatment": "Inhaled bronchodilators",
+    "Follow-up": "2 weeks"
+  },
+  {
+    "id": "sample_5",
+    "Patient": "Laura White",
+    "Diagnosis": "Gestational Diabetes",
+    "Treatment": "Diet control and insulin PRN",
+    "Follow-up": "Weekly"
+  },
+  {
+    "id": "sample_6",
+    "Patient": "Kevin Liu",
+    "Diagnosis": "Osteoarthritis",
+    "Treatment": "NSAIDs and physiotherapy",
+    "Follow-up": "6 weeks"
+  },
+  {
+    "id": "sample_7",
+    "Patient": "Sara Khan",
+    "Diagnosis": "Iron-deficiency anemia",
+    "Treatment": "Oral iron supplements",
+    "Follow-up": "2 months"
+  },
+  {
+    "id": "sample_8",
+    "Patient": "Mark Evans",
+    "Diagnosis": "Hyperlipidemia",
+    "Treatment": "Atorvastatin 20mg nightly",
+    "Follow-up": "3 months"
+  },
+  {
+    "id": "sample_9",
+    "Patient": "Priya Patel",
+    "Diagnosis": "Migraine",
+    "Treatment": "Sumatriptan PRN",
+    "Follow-up": "PRN"
+  },
+  {
+    "id": "sample_10",
+    "Patient": "Daniel Kim",
+    "Diagnosis": "Chronic Kidney Disease Stage 3",
+    "Treatment": "ACE inhibitor, monitor eGFR",
+    "Follow-up": "1 month"
+  }
+]

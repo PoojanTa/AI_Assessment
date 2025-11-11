@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pillow
+pytesseract
+python-multipart
+transformers
+sentence-transformers
+chromadb
+faiss-cpu
+langchain
+uvicorn
+httpx
+gunicorn
+python-dotenv
